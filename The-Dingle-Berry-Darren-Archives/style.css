@@ -1,0 +1,40 @@
+
+body {
+    background: #050505;
+    color: #00ff66;
+font-family: 'Courier New', monospace;
+margin: 0;
+}
+
+.header {
+    text-align: center;
+    padding: 40px;
+    border-bottom: 2 px solid #00ff66
+}
+
+h1 {
+    font-size: 40px;
+}
+
+.classified
+.case {
+    margin: 40px auto;
+    padding: 25px;
+    width: 70%;
+    border: 1px solid #00ff66;
+    background: #101010;
+}
+
+button {
+    background: transparent;
+    color: #00ff66;
+    border: 2px solid #00ff66;
+    padding: 15px 30 px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+button:hover {
+    background: #00ff66;
+    color: black;
+}
